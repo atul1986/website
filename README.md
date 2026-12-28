@@ -6,6 +6,16 @@ The page works on GitHub Pages as it is. The extra features — visitor database
 
 Your academic website, now with a visitor database, a chatbot, a private visitor dashboard and research figures that update themselves every day.
 
+## Automatic updates (GitHub Pages, no server needed)
+
+| Figures | Where they come from | How they refresh |
+|---|---|---|
+| ORCID works and peer reviews, new papers (Crossref), Google News, Google Books | `data/live.json` | GitHub Action **Update research figures** (`.github/workflows/sync.yml` runs `sync.mjs`) every 2 days. Run it any time from the Actions tab. |
+| Google Scholar, Scopus, Elsevier Reviewer Hub | `data/profiles.json` | Need a sign-in or do not allow robots, so they are read from the owner's own browser every 2 days. The Elsevier day count also falls by one each day by itself. |
+| Growth since earlier readings | `data/history.json` | Written by the Action. |
+
+Optional: add the repository secrets `SERPAPI_KEY` (Google Scholar) and `SCOPUS_API_KEY` (Scopus) under Settings, Secrets and variables, Actions. Those two then refresh inside the Action as well. The page always uses the newer reading, and a source that fails keeps its last good figures.
+
 ## What's inside
 
 | File | What it is |

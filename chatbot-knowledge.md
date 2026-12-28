@@ -20,11 +20,11 @@ Ph.D. CSE (SGBAU, Amravati); M.Tech. CSE (RGPV University); MBA IT (Mumbai Unive
 Internet of Things and edge computing, machine & deep learning, network and cyber security, blockchain, cloud computing, healthcare AI, smart agriculture, vehicular networks (VANET).
 
 ## Impact
-- Google Scholar (Nov 2026): 1,277 citations, h-index 21, i10-index 42 (since 2021: 1,128 / 19 / 34). Live figures are shown on the page.
-- 75+ publications (17 SCI, 36 Scopus, others); 48 patents (8 granted, incl. Australian innovation patents); 26 copyrights; 6 books; 45+ expert talks and 30+ workshops.
+- Google Scholar (28 Dec 2026): 1,446 citations, h-index 22, i10-index 44 (since 2021: 1,286 / 21 / 36). Scopus: 730 citations, 84 documents, h-index 16. Live figures are shown on the page.
+- 84 documents in Scopus, 17 SCI papers, 81 works on ORCID; 48 patents (8 granted, incl. Australian innovation patents); 26 copyrights; 6 books; 45+ expert talks and 30+ workshops.
 - Top1000 Scholar 2026 (Scholarly Index): World Rank #33 and India Rank #12 in the topic "Currency Recognition and Detection" (2021–2025 impact window), impact score 76.67, top 7.9%.
-- Reviewer and editor for 49+ Scopus and SCI journals (IEEE Access, Applied Soft Computing, Biomedical Signal Processing and Control, T&F Applied AI and more), with 280+ peer reviews verified on ORCID.
-- Elsevier Reviewer Hub: 6,089 days (16+ years) of access to Scopus, ScienceDirect and Reaxys earned through peer reviewing (30 days per accepted review invitation).
+- Reviewer and editor for 50 Scopus and SCI journals (IEEE Access, Applied Soft Computing, Biomedical Signal Processing and Control, T&F Applied AI and more), with 337 peer reviews verified on ORCID.
+- Elsevier Reviewer Hub: 7,751 days (21+ years, on 28 Dec 2026) of access to Scopus, ScienceDirect and Reaxys earned through peer reviewing (30 days per accepted review invitation).
 - Research grants of ₹23.1 lakh: ISRO ₹10,00,000; Ajay Bio-Tech ₹5,60,000; BCUD Pune ₹3,00,000; La Trobe University, Australia ₹2,50,000; Jidnyasa Fellowship ₹2,00,000.
 
 ## Awards & certifications
@@ -60,3 +60,4 @@ Dean & Coordinator R&D, Ph.D. Coordinator, NIRF Coordinator, NBA/NAAC Criteria 3
 
 ## Profiles
 Google Scholar https://scholar.google.com/citations?user=5kZO4MoAAAAJ · ORCID 0000-0002-6162-8200 · Scopus Author ID 57202995656
+- World Top 2% Scholar in Computer Science and Information Technology, ScholarlyIndex 2026 Official Edition (data through 31 Dec 2025).

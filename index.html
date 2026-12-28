@@ -519,7 +519,7 @@ dialog#lightbox button{position:absolute;top:10px;right:10px;background:var(--in
           <a class="btn" href="#publications">Explore my research</a>
           <a class="btn ghost" href="#collaborate">Find a project with me</a>
           <a class="btn ghost" href="#intro-video" id="watchBtn">▶ Watch 1-min intro</a>
-          <button class="btn ghost cvBtn" type="button">Open my CV</button>
+          <button class="btn ghost cvBtn" type="button">Request my CV</button>
         </div>
         <div class="ids" aria-label="Research profiles">
           <a class="idc" href="https://scholar.google.com/citations?hl=en&amp;user=5kZO4MoAAAAJ&amp;view_op=list_works&amp;sortby=pubdate" target="_blank" rel="noopener"><i style="background:#4285F4">GS</i><div><b>Google Scholar</b><span id="idCites"><span data-live="cites">1,446</span> citations · h-index <span data-live="h">22</span></span></div></a>
@@ -707,7 +707,7 @@ dialog#lightbox button{position:absolute;top:10px;right:10px;background:var(--in
     <p class="pub-count" id="pubCount"></p>
     <ul class="pubs" id="pubList"></ul>
     <button class="btn ghost more" id="moreBtn">Show more</button>
-    <div class="dl-row"><button class="btn ghost" id="bibBtn" type="button">Download all as BibTeX</button><button class="btn ghost cvBtn" type="button">Open my CV</button></div>
+    <div class="dl-row"><button class="btn ghost" id="bibBtn" type="button">Download all as BibTeX</button><button class="btn ghost cvBtn" type="button">Request my CV</button></div>
     <p style="margin-top:22px;color:var(--muted);font-size:.92rem">Full, always-current list on <a href="https://scholar.google.com/citations?hl=en&user=5kZO4MoAAAAJ&view_op=list_works&sortby=pubdate" target="_blank" rel="noopener">Google Scholar</a>, <a href="https://www.scopus.com/authid/detail.uri?authorId=57202995656" target="_blank" rel="noopener">Scopus</a> and <a href="https://orcid.org/0000-0002-6162-8200" target="_blank" rel="noopener">ORCID</a>.</p>
   </div>
 </section>
@@ -872,7 +872,7 @@ dialog#lightbox button{position:absolute;top:10px;right:10px;background:var(--in
           <div><label for="ce">Email</label><input id="ce" type="email" required autocomplete="email"></div>
         </div>
         <label for="cs">Reason</label>
-        <select id="cs"><option>Research collaboration</option><option>Ph.D. / M.Tech guidance</option><option>Expert talk or FDP</option><option>Patent or copyright</option><option>Book chapter</option><option>Something else</option></select>
+        <select id="cs"><option>Research collaboration</option><option>Ph.D. / M.Tech guidance</option><option>Expert talk or FDP</option><option>Patent or copyright</option><option>Book chapter</option><option>CV request</option><option>Something else</option></select>
         <label for="cm">Message</label>
         <textarea id="cm" required></textarea>
         <button class="btn" style="margin-top:16px" type="submit" id="sendBtn">Send message</button>
@@ -1783,7 +1783,7 @@ if(onServer) fetch(API+'/api/web').then(r=>r.ok?r.json():null).then(d=>{ if(d) a
 })();
 /* ============ LIVE DATA — profiles.json (Scholar, Scopus, Elsevier) + live.json (ORCID, Crossref, Google), refreshed every 2 days ============ */
 const LIVE={scholar:{asOf:'2026-12-28'},scopus:{asOf:'2026-12-28',citations:730,documents:84,hIndex:16},orcid:{asOf:'2026-12-28',works:81,reviews:337,journalCount:50,journals:[]},elsevier:{asOf:'2026-12-28',daysRemaining:7751}};
-// Listed here, but the published author list does not show A. B. Kathole. Kept out of the CV and BibTeX until confirmed.
+// Listed here, but the published author list does not show A. B. Kathole. Kept out of the BibTeX until confirmed.
 const UNCONFIRMED=/^(A secure routing protocol for improving the energy|Enhancing anomaly detection in industrial|IoT-enabled agricultural waste management|Microcontroller based automatic plant)/;
 const dstr=d=>new Date(d).toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'});
 const accessDays=()=>Math.max(0,LIVE.elsevier.daysRemaining-Math.max(0,Math.floor((Date.now()-Date.parse(LIVE.elsevier.asOf))/864e5)));
@@ -1868,7 +1868,7 @@ function applyLive(prof,live,hist){
   let t,w=innerWidth; addEventListener('resize',()=>{ if(innerWidth===w) return; w=innerWidth; clearTimeout(t); t=setTimeout(renderGalaxy,200); });
 })();
 
-/* ============ CV AND BIBTEX — built from the figures and papers on the page, so always current ============ */
+/* ============ BIBTEX DOWNLOAD AND CV REQUESTS — the CV itself is not on this site ============ */
 const mine=()=>PUBS.filter(p=>!UNCONFIRMED.test(p[0]));
 $('#bibBtn').onclick=()=>{
   const seen={}, e=s=>String(s).replace(/[{}\\]/g,'').replace(/&/g,'\\&').replace(/%/g,'\\%');
@@ -1877,23 +1877,8 @@ $('#bibBtn').onclick=()=>{
     return `@${book?'book':ch?'incollection':'article'}{${k},\n  title = {${e(p[0].replace(' (edited book)',''))}},\n  ${book?'editor':'author'} = {Kathole, Atul B. and others},\n  ${book?'publisher':ch?'booktitle':'journal'} = {${e(p[1])}},\n  year = {${p[2]}}${doi?`,\n  doi = {${doi[1]}}`:''}\n}`; }).join('\n\n');
   const a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([bib],{type:'application/x-bibtex'})); a.download='Atul-Kathole-publications.bib'; a.click(); setTimeout(()=>URL.revokeObjectURL(a.href),5000); toast('BibTeX file downloaded');
 };
-function cvHtml(){
-  const O=LIVE.orcid, S=LIVE.scopus, P=mine(), li=p=>`<li>${esc(p[0])}. <i>${esc(p[1])}</i>, ${p[2]}.${p[3]?` Cited ${p[3]} times.`:''}</li>`;
-  const txt=s=>[...document.querySelectorAll(s)];
-  return `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>CV - Dr. Atul B. Kathole</title><style>body{font:11pt/1.45 Georgia,serif;color:#142033;max-width:780px;margin:32px auto;padding:0 24px}h1{font-size:22pt;margin:0}h2{font:700 12.5pt system-ui,sans-serif;border-bottom:1.5px solid #2348D6;padding-bottom:3px;margin:22px 0 8px;break-after:avoid}p{margin:4px 0}ul,ol{margin:6px 0;padding-left:20px}li{margin:4px 0;break-inside:avoid}table{border-collapse:collapse;width:100%}td{padding:5px 8px;border-bottom:1px solid #d8dee7}button{font:600 11pt system-ui;padding:10px 18px;border-radius:99px;border:0;background:#2348D6;color:#fff;cursor:pointer;float:right}@media print{button{display:none}body{margin:0;max-width:none;padding:0}@page{margin:18mm}}</style></head><body>
-<button onclick="print()">Save as PDF</button><h1>Dr. Atul B. Kathole</h1><p>Professor of Computer Engineering, Associate Dean – Academics<br>Ajeenkya D. Y. Patil University, Pune, India</p><p>${esc(CONFIG.email)} · ORCID 0000-0002-6162-8200 · Scopus 57202995656<br>${esc(CONFIG.siteUrl)}</p>
-<h2>Research figures</h2><table><tr><td>Google Scholar (${dstr(LIVE.scholar.asOf)})</td><td>${fmt(M.cites)} citations, h-index ${M.h}, i10-index ${M.i10}</td></tr><tr><td>Scopus (${dstr(S.asOf)})</td><td>${fmt(S.citations)} citations, ${S.documents} documents, h-index ${S.hIndex}</td></tr><tr><td>Peer review, ORCID (${dstr(O.asOf)})</td><td>${O.reviews} reviews for ${O.journalCount} journals</td></tr><tr><td>Patents and copyrights</td><td>48 patents (8 granted), 26 copyrights</td></tr></table>
-<h2>Positions</h2><ul>${txt('.timeline li').map(l=>`<li><b>${esc(l.querySelector('h3').textContent)}</b>, ${esc(l.querySelector('p').textContent)} (${esc(l.querySelector('time').textContent)})</li>`).join('')}</ul>
-<h2>Education</h2><ul>${txt('.edu li').map(l=>`<li>${esc(l.firstChild.textContent.trim())}, ${esc(l.querySelector('span').textContent)}</li>`).join('')}</ul>
-<h2>Recognition</h2><ul><li>World Top 2% Scholar, Computer Science and Information Technology, ScholarlyIndex 2026 Official Edition</li><li>World Rank 33, India Rank 12 in Currency Recognition and Detection, Top1000 Scholar 2026</li><li>Best Presentation Award, ICICITES 2021</li><li>Session Chair, ICONAT 2022 (IEEE Bombay Section)</li><li>Junior Research Award, international conference, Bangalore, 2018</li></ul>
-<h2>Most cited work</h2><ol>${[...P].filter(p=>p[3]).sort((a,b)=>b[3]-a[3]).slice(0,10).map(li).join('')}</ol>
-<h2>Recent publications</h2><ol>${[...P].sort((a,b)=>b[2]-a[2]).slice(0,20).map(li).join('')}</ol>
-<h2>Books</h2><ul>${BOOKS.filter(b=>b.status==='Published').map(b=>`<li>${esc(b.t)}${b.s?': '+esc(b.s):''}. ${esc(b.role)}. ${esc(b.pub)}, ${esc(b.date||'')}.</li>`).join('')}</ul>
-<h2>Granted patents</h2><ul>${PATENTS.filter(p=>p[2]==='Granted').map(p=>`<li>${esc(p[0])}, no. ${esc(p[1])}</li>`).join('')}</ul>
-<h2>Research grants</h2><ul>${GRANTS.map(g=>`<li>${esc(g[0])}: ₹${fmt(g[1])}. ${esc(g[2])}</li>`).join('')}</ul>
-<h2>Journals reviewed for most often</h2><p>${[...O.journals].sort((a,b)=>b[1]-a[1]).slice(0,12).map(j=>`${esc(j[0])} (${j[1]})`).join(', ')}.</p></body></html>`;
-}
-document.querySelectorAll('.cvBtn').forEach(b=>b.onclick=()=>{ const w=open('','_blank'); if(!w){ toast('Please allow pop-ups to open the CV'); return; } w.document.write(cvHtml()); w.document.close(); });
+document.querySelectorAll('.cvBtn').forEach(b=>b.onclick=()=>{ $('#cs').value='CV request'; $('#cm').value='Hello Dr. Kathole, I would like to request your CV.\n\nPurpose: \nOrganisation: ';
+  $('#contact').scrollIntoView({behavior:reduced?'auto':'smooth'}); toast('Add your name, email and purpose, then send. The CV is shared on request.'); });
 </script>
 </body>
 </html>

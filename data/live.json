@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T12:37:25.076Z",
+ "updated": "2026-12-28T12:58:40.497Z",
  "orcid": {
   "asOf": "2026-12-28",
   "works": 81,
@@ -402,6 +402,20 @@
    "url": "https://doi.org/10.1201/9781779647283-6"
   },
   {
+   "t": "Bioengineering and IoT: Shaping the Future of Healthcare",
+   "v": "",
+   "y": 2026,
+   "type": "book",
+   "url": "https://doi.org/10.1201/9781003547020"
+  },
+  {
+   "t": "Smart Farm Management Systems: Integrating IoT with Big Data Analytics",
+   "v": "",
+   "y": 2026,
+   "type": "book",
+   "url": "https://doi.org/10.1201/9781779647283"
+  },
+  {
    "t": "Advancing electronic medical data protection through blockchain innovation",
    "v": "Blockchain and Digital Twin for Smart Hospitals (Elsevier), chapter",
    "y": 2025,
@@ -555,6 +569,20 @@
    "url": "https://doi.org/10.1038/s41598-025-99559-8"
   },
   {
+   "t": "Efficient fuzzy ranking with ensemble machine learning network for attack detection and classification in VANET",
+   "v": "Expert Systems with Applications",
+   "y": 2025,
+   "type": "journal-article",
+   "url": "https://doi.org/10.1016/j.eswa.2025.127295"
+  },
+  {
+   "t": "Improving Electronic Health Record Security with Blockchain: A Comprehensive Analysis of Current Innovations and Future Directions",
+   "v": "Decentralized Healing: Transforming Healthcare with Federated Learning and Blockchain Technologies",
+   "y": 2025,
+   "type": "book-chapter",
+   "url": "https://doi.org/10.1201/9781003546559-7"
+  },
+  {
    "t": "Erratum to “Identify and classify pests in the agricultural sector using metaheuristics deep learning approach” [Franklin Open Volume 3, June 2023, 100024]",
    "v": "Franklin Open",
    "y": 2024,
@@ -623,13 +651,111 @@
    "y": 2024,
    "type": "journal-article",
    "url": "https://doi.org/10.1109/access.2024.3447829"
+  },
+  {
+   "t": "A Blockchain-Based Approach to Ensuring the Security of Electronic Data",
+   "v": "International Journal of Intelligent Systems and Applications in Engineering",
+   "y": 2024,
+   "type": "journal-article",
+   "url": "https://www.scopus.com/inward/record.uri?eid=2-s2.0-85184880542&partnerID=40&md5=55bdd83378fedd2b351f394aa27edf6d"
+  },
+  {
+   "t": "A Comprehensive Framework for Facial Emotion Detection using Deep Learning",
+   "v": "International Journal of Performability Engineering",
+   "y": 2024,
+   "type": "journal-article",
+   "url": "https://doi.org/10.23940/ijpe.24.08.p3.487497"
+  },
+  {
+   "t": "IoT Approach for Ensuring Safety in smart Cities for Energy Saving",
+   "v": "Journal of Electrical Systems",
+   "y": 2024,
+   "type": "journal-article",
+   "url": "https://doi.org/10.52783/JES.1337"
+  },
+  {
+   "t": "IoT-Based Smart Agriculture for Onion Plant Disease Management: A Comprehensive Approach",
+   "v": "International Journal of Intelligent Systems and Applications in Engineering",
+   "y": 2024,
+   "type": "journal-article",
+   "url": "https://www.scopus.com/inward/record.uri?eid=2-s2.0-85186859749&partnerID=40&md5=0a7a89b7e02c4fe6085d19b0b414b0c5"
   }
  ],
- "news": [],
+ "news": [
+  {
+   "title": "Volatility-adaptive temporal learning framework using hybrid ARIMA-QuadGRU attention for multi-regime financial forecasting - Nature",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yU29Cd3M3S1FUc2IzcXBGRm5kYmh3T18xX3pfVmVCVjZ6czVQSGdQeHAwTjBaNlB2YWFCVkxURnYwVDZIazBFRFBEODdwZXdmZEJSVnYzQmZPblhQSEVB?oc=5",
+   "date": "Thu, 27 Aug 2026 07:00:00 GMT",
+   "source": "Nature"
+  },
+  {
+   "title": "SENTINEL-Chain: a blockchain-integrated privacy-preserving framework for secure healthcare data publishing - Frontiers",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRWRrZjhQZnJaa2pkUW0xVHZxNGwwSl93WHZhSVkxbGdhNjdwVGtvLUo0a1YtaHBwY25TVExweVlXR0lzNmdRX29ody1Vb1RxSlNQYlJJMnBwM0lSR0llMjJpemI2bDZFZk01Yk9UYWRMaW11X3Exd3VveDhDTENJZjFBLWZiUXVsbHZYcnpNaDRySEpiSkpV?oc=5",
+   "date": "Tue, 28 Apr 2026 01:00:38 GMT",
+   "source": "Frontiers"
+  },
+  {
+   "title": "Novel load balancing mechanism for cloud networks using dilated and attention-based federated learning with Coati Optimization - Nature",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2bDVYZm9oakdBYU55LVNPVkxrX05oTUE2TDVuR3NDbUVieEY4dGtONGg4bjc4MUZfdm9iTjBUYm5vaGNRcnBMRml5bnRLcWlUQTlCdFpwZ2NrZEwzOEtv?oc=5",
+   "date": "Thu, 01 May 2025 07:00:00 GMT",
+   "source": "Nature"
+  }
+ ],
  "books": [],
  "sources": {
   "ORCID": "2026-12-28",
-  "Crossref": "2026-12-28"
+  "Crossref": "2026-12-28",
+  "ORCID reviews": "2026-12-28",
+  "Google News": "2026-12-28"
  },
- "issn": {}
+ "issn": {
+  "issn:1110-8665": "Egyptian Informatics Journal",
+  "issn:2772-5022": "Applied Food Research",
+  "issn:2352-3409": "Data in Brief",
+  "issn:2214-5796": "Big Data Research",
+  "issn:0168-1699": "Computers and Electronics in Agriculture",
+  "issn:1476-9271": "Computational Biology and Chemistry",
+  "issn:1568-4946": "Applied Soft Computing",
+  "issn:1959-0318": "IRBM",
+  "issn:2773-1863": "Franklin Open",
+  "issn:2405-8440": "Heliyon",
+  "issn:1380-7501": "Multimedia Tools and Applications",
+  "issn:2665-9174": "Measurement Sensors",
+  "issn:0305-0548": "Computers & Operations Research",
+  "issn:0169-7439": "Chemometrics and Intelligent Laboratory Systems",
+  "issn:2590-2911": "Social Sciences & Humanities Open",
+  "issn:2352-6483": "Smart Health",
+  "issn:0030-4026": "Optik",
+  "issn:2666-0164": "Case Studies in Chemical and Environmental Engineering",
+  "issn:2772-3755": "Smart Agricultural Technology",
+  "issn:0045-7906": "Computers & Electrical Engineering",
+  "issn:2666-5212": "Intelligence-Based Medicine",
+  "issn:0743-7315": "Journal of Parallel and Distributed Computing",
+  "issn:0020-0255": "Information Sciences",
+  "issn:1570-8705": "Ad Hoc Networks",
+  "issn:0167-8809": "Agriculture Ecosystems & Environment",
+  "issn:0925-5214": "Postharvest Biology and Technology",
+  "issn:1087-6553": "Cybernetics & Systems",
+  "issn:1540-756X": "Journal of Sustainable Forestry",
+  "issn:1558-4127": "IEEE Transactions on Consumer Electronics",
+  "issn:3050-4759": "Next Research",
+  "issn:0308-521X": "Agricultural Systems",
+  "issn:2590-0056": "Array",
+  "issn:2468-2276": "Scientific African",
+  "issn:2210-6707": "Sustainable Cities and Society",
+  "issn:1746-8094": "Biomedical Signal Processing and Control",
+  "issn:1574-0137": "Computer Science Review",
+  "issn:2213-1388": "Sustainable Energy Technologies and Assessments",
+  "issn:2215-0161": "MethodsX",
+  "issn:2073-8994": "Symmetry",
+  "issn:2624-800X": "Journal of Cybersecurity and Privacy",
+  "issn:2227-7390": "Mathematics",
+  "issn:2590-1230": "Results in Engineering",
+  "issn:2089-3272": "Indonesian Journal of Electrical Engineering and Informatics (IJEEI)",
+  "issn:2169-3536": "IEEE Access",
+  "issn:2161-3915": "Transactions on Emerging Telecommunications Technologies",
+  "issn:1751-8636": "IET Communications",
+  "issn:0022-474X": "Journal of Stored Products Research",
+  "issn:1087-6545": "Applied Artificial Intelligence"
+ }
 }

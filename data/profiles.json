@@ -1,0 +1,238 @@
+{
+ "_note": "Figures from profiles that need a sign-in or do not allow robots. Refreshed every 2 days from the owner's own signed-in browser; can also be edited by hand.",
+ "scholar": {
+  "asOf": "2026-12-28",
+  "citations": 1446,
+  "citationsSince": 1286,
+  "hIndex": 22,
+  "hIndexSince": 21,
+  "i10": 44,
+  "i10Since": 36,
+  "sinceYear": 2021,
+  "perYear": {
+   "2013": 4,
+   "2014": 10,
+   "2015": 26,
+   "2016": 20,
+   "2017": 22,
+   "2018": 31,
+   "2019": 15,
+   "2020": 22,
+   "2021": 20,
+   "2022": 49,
+   "2023": 85,
+   "2024": 180,
+   "2025": 302,
+   "2026": 620
+  },
+  "paperCitations": [
+   [
+    "Federated learning aided breast cancer detection with intelligent Heuristic-based deep learning framework",
+    126
+   ],
+   [
+    "IoT-enabled pest identification and classification with new meta-heuristic-based deep learning framework",
+    56
+   ],
+   [
+    "Energy-aware UAV based on blockchain model using IoE application in 6G network-driven cybertwin",
+    52
+   ],
+   [
+    "Improved secure encryption with energy optimization using random permutation pseudo algorithm based on Internet of Thing in wireless sensor networks",
+    52
+   ],
+   [
+    "Identify and classify pests in the agricultural sector using metaheuristics deep learning approach",
+    50
+   ],
+   [
+    "A blockchain-based approach to ensuring the security of electronic data",
+    47
+   ],
+   [
+    "IoT-based smart agriculture for onion plant disease management: A comprehensive approach",
+    43
+   ],
+   [
+    "Robust authentication system with privacy preservation of biometrics",
+    42
+   ],
+   [
+    "Secure federated cloud storage protection strategy using hybrid heuristic attribute-based encryption with permissioned blockchain",
+    41
+   ],
+   [
+    "Electronic health records protection strategy by using blockchain approach",
+    39
+   ],
+   [
+    "Solar energy prediction in IoT system based optimized complex-valued spatio-temporal graph convolutional neural network",
+    38
+   ],
+   [
+    "Detecting black and gray hole attacks in mobile ad hoc network using an adaptive method",
+    29
+   ],
+   [
+    "Development of student intent-based educational chatbot system with adaptive and attentive DTCN on symmetric convolution approach",
+    28
+   ],
+   [
+    "Machine learning & its classification techniques",
+    24
+   ],
+   [
+    "A novel approach to IoT security for intrusion detection system using ensemble network and heuristic-assisted feature fusion",
+    24
+   ],
+   [
+    "A novel chatbot driven by sentiment analysis using a capsule network and BiLSTM for online user feedback on consumer electronics",
+    23
+   ],
+   [
+    "Enhanced security mechanism in vehicular networks using ensemble machine learning to detect malicious activity in VANETs",
+    21
+   ],
+   [
+    "Image classification using deep learning algorithms for cotton crop disease detection",
+    20
+   ],
+   [
+    "Integrating MLOps and EEG techniques for enhanced crime detection and prevention",
+    19
+   ],
+   [
+    "Novel load balancing mechanism for cloud networks using dilated and attention-based federated learning with Coati Optimization",
+    18
+   ],
+   [
+    "IoT Approach for Ensuring Safety in smart Cities for Energy Saving",
+    18
+   ],
+   [
+    "Optimization-based resource scheduling techniques in cloud computing environment: A review of scientific workflows and future directions",
+    17
+   ],
+   [
+    "Efficient fuzzy ranking with ensemble machine learning network for attack detection and classification in VANET",
+    16
+   ],
+   [
+    "Improved optimization algorithm for resource management in cloud applications with performance monitor of VM provisioning, placement and recycling",
+    11
+   ],
+   [
+    "Challenges and key issues in IoT privacy and security",
+    11
+   ],
+   [
+    "Energy aware optimal virtual machine scheduling in cloud environment using hybridized egret swarm with sea lion optimization algorithm",
+    9
+   ],
+   [
+    "Sentiment analysis-based automatic stress and emotion recognition using weighted fused fusion-based cascaded dtcn with attention mechanism from eeg signal",
+    9
+   ],
+   [
+    "Secure hybrid approach for sharing data securely in VANET",
+    8
+   ],
+   [
+    "Smart Agriculture Plant Health Monitoring Using IoT",
+    6
+   ],
+   [
+    "Advancing electronic medical data protection through blockchain innovation",
+    5
+   ],
+   [
+    "Designing an optimal task scheduling and VM placement in the cloud environment with multi-objective constraints using Hybrid Lemurs and Gannet Optimization Algorithm",
+    4
+   ],
+   [
+    "A comprehensive framework for facial emotion detection using deep learning",
+    4
+   ],
+   [
+    "Automated waste management system: A deep learning approach",
+    4
+   ],
+   [
+    "Optimizing cloud task scheduling and VM placement with multi-objective constraints using hybrid lemurs and gannet optimization algorithm",
+    3
+   ],
+   [
+    "Multi-order hypergraph convolutional network framework for intracranial brain hemorrhage detection in wearable healthcare systems",
+    3
+   ],
+   [
+    "An intelligent framework of groundnut plant disease classification using heuristic approach-aided multilevel K-means clustering and attention-based hybrid dilated residual network",
+    3
+   ],
+   [
+    "Species identification for Indian seafood markets: A machine learning approach with a fish dataset",
+    3
+   ],
+   [
+    "Classification of dna-protein interactions based on protein structure and sequence using convolution neural networks and encoding techniques",
+    3
+   ],
+   [
+    "License Plate Recognition for Detecting Stolen Vehicle Using Deep Learning",
+    3
+   ],
+   [
+    "An Innovative Onion Disease Classification Framework Using Smart IoT Assisted Multi-Scale Attention-Based ResNeXt with SPP via Modified Cat–Mouse Optimizer",
+    2
+   ],
+   [
+    "Hybrid convolutional model for size and maturity-based ripening detection",
+    2
+   ],
+   [
+    "Security Issues in Generative Adversarial Networks",
+    2
+   ],
+   [
+    "Intelligent Information System for Detection of COVID-19 Based on AI",
+    2
+   ],
+   [
+    "Providing Security in Vehicular Adhoc Network using Cloud Computing by secure key Method",
+    2
+   ],
+   [
+    "Adaptive Intrusion Prevention for Military Internet of Things: Emerging Innovations and Security Challenges",
+    1
+   ],
+   [
+    "lsA secure federated cloud storage protection through F-backend attribute based access and blockchain",
+    1
+   ],
+   [
+    "Enhancing Patient Care through the Use of Machine Learning-Powered Internet of Things (IoT) Solutions in the Healthcare Industry",
+    1
+   ],
+   [
+    "Image editing using generative adversarial network",
+    1
+   ],
+   [
+    "Automated framework for detecting unknown activity in a vehicular ad hoc network",
+    1
+   ]
+  ]
+ },
+ "scopus": {
+  "asOf": "2026-12-28",
+  "citations": 730,
+  "citingDocuments": 518,
+  "documents": 84,
+  "hIndex": 16
+ },
+ "elsevier": {
+  "asOf": "2026-12-28",
+  "daysRemaining": 7751
+ }
+}

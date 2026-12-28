@@ -1,0 +1,635 @@
+{
+ "updated": "2026-12-28T12:37:25.076Z",
+ "orcid": {
+  "asOf": "2026-12-28",
+  "works": 81,
+  "reviews": 337,
+  "journalCount": 50,
+  "journals": [
+   [
+    "Ad Hoc Networks",
+    4
+   ],
+   [
+    "Agricultural Systems",
+    3
+   ],
+   [
+    "Agriculture, Ecosystems & Environment",
+    2
+   ],
+   [
+    "Applied Artificial Intelligence",
+    1
+   ],
+   [
+    "Applied Food Research",
+    12
+   ],
+   [
+    "Applied Soft Computing",
+    38
+   ],
+   [
+    "Array",
+    8
+   ],
+   [
+    "Big Data Research",
+    14
+   ],
+   [
+    "Biomedical Signal Processing and Control",
+    4
+   ],
+   [
+    "Case Studies in Chemical and Environmental Engineering",
+    3
+   ],
+   [
+    "Chemometrics and Intelligent Laboratory Systems",
+    3
+   ],
+   [
+    "Computational Biology and Chemistry",
+    2
+   ],
+   [
+    "Computer Science Review",
+    2
+   ],
+   [
+    "Computers & Electrical Engineering",
+    7
+   ],
+   [
+    "Computers & Operations Research",
+    2
+   ],
+   [
+    "Computers and Electronics in Agriculture",
+    21
+   ],
+   [
+    "Cybernetics and Systems",
+    2
+   ],
+   [
+    "Data in Brief",
+    5
+   ],
+   [
+    "Egyptian Informatics Journal",
+    15
+   ],
+   [
+    "Franklin Open",
+    33
+   ],
+   [
+    "Heliyon",
+    3
+   ],
+   [
+    "ICT Express",
+    1
+   ],
+   [
+    "IEEE Access",
+    52
+   ],
+   [
+    "IEEE Transactions on Consumer Electronics",
+    5
+   ],
+   [
+    "IET Communications",
+    1
+   ],
+   [
+    "IGI Global Book Chapter Peer Reviews",
+    2
+   ],
+   [
+    "Indonesian Journal of Electrical Engineering and Informatics (IJEEI)",
+    1
+   ],
+   [
+    "Information Sciences",
+    8
+   ],
+   [
+    "Intelligence-Based Medicine",
+    8
+   ],
+   [
+    "IRBM",
+    2
+   ],
+   [
+    "Journal of Cybersecurity and Privacy",
+    1
+   ],
+   [
+    "Journal of Parallel and Distributed Computing",
+    6
+   ],
+   [
+    "Journal of Stored Products Research",
+    1
+   ],
+   [
+    "Journal of Sustainable Forestry",
+    3
+   ],
+   [
+    "Mathematics",
+    2
+   ],
+   [
+    "Measurement: Sensors",
+    2
+   ],
+   [
+    "MethodsX",
+    2
+   ],
+   [
+    "Multimedia Tools and Applications",
+    5
+   ],
+   [
+    "Next Research",
+    1
+   ],
+   [
+    "Optik",
+    11
+   ],
+   [
+    "Postharvest Biology and Technology",
+    1
+   ],
+   [
+    "Results in Engineering",
+    1
+   ],
+   [
+    "Scientific African",
+    1
+   ],
+   [
+    "Smart Agricultural Technology",
+    15
+   ],
+   [
+    "Smart Health",
+    10
+   ],
+   [
+    "Social Sciences & Humanities Open",
+    2
+   ],
+   [
+    "Sustainable Cities and Society",
+    5
+   ],
+   [
+    "Sustainable Energy Technologies and Assessments",
+    2
+   ],
+   [
+    "Symmetry",
+    1
+   ],
+   [
+    "Transactions on Emerging Telecommunications Technologies",
+    1
+   ]
+  ]
+ },
+ "works": [
+  {
+   "t": "lsA secure federated cloud storage protection through F-backend attribute based access and blockchain",
+   "v": "Journal of Cloud Computing",
+   "y": 2026,
+   "url": "https://doi.org/10.1186/s13677-026-00917-2"
+  },
+  {
+   "t": "An intelligent heuristic optimization and transformer-driven deep ensemble framework with ASPP for automated TB screening from chest X-rays",
+   "v": "Indian Journal of Tuberculosis",
+   "y": 2026,
+   "url": "https://doi.org/10.1016/j.ijtb.2026.05.009"
+  },
+  {
+   "t": "Optimizing cloud task scheduling and VM placement with multi-objective constraints using hybrid lemurs and gannet optimization algorithm",
+   "v": "Multimedia Tools and Applications",
+   "y": 2026,
+   "url": "https://doi.org/10.1007/s11042-026-21197-7"
+  },
+  {
+   "t": "Hybrid convolutional model for size and maturity-based ripening detection",
+   "v": "Multimedia Tools and Applications",
+   "y": 2026,
+   "url": "https://doi.org/10.1007/s11042-026-21318-2"
+  },
+  {
+   "t": "Transforming cyber security in modern power grids: the synergistic application of complex recurrent spectral network to address vulnerabilities and ensure resilience",
+   "v": "International Journal of Power Electronics",
+   "y": 2026,
+   "url": "https://doi.org/10.1504/IJPELEC.2026.152430"
+  },
+  {
+   "t": "Adaptive Intrusion Prevention for Military Internet of Things: Emerging Innovations and Security Challenges",
+   "v": "The Internet of Things in the Defence Industry, chapter",
+   "y": 2026,
+   "url": "https://doi.org/10.1108/978-1-83549-198-020261009"
+  },
+  {
+   "t": "Tools and Methods for Computational Healthcare Engineering",
+   "v": "Signals and Communication Technology (Springer), chapter",
+   "y": 2026,
+   "url": "https://doi.org/10.1007/978-3-031-89700-9_10"
+  },
+  {
+   "t": "Adaptive Hybrid Segmentation and Attention-Driven Residual ShuffleNet to Enhance the Detection of Tomato Leaf Disease",
+   "v": "Smart Farm Management Systems (Apple Academic Press / CRC Press), chapter",
+   "y": 2026,
+   "url": "https://doi.org/10.1201/9781779647283-4"
+  },
+  {
+   "t": "An Intelligent IoT System for Agricultural Waste Management and Green Energy Generation",
+   "v": "Smart Farm Management Systems (Apple Academic Press / CRC Press), chapter",
+   "y": 2026,
+   "url": "https://doi.org/10.1201/9781779647283-3"
+  },
+  {
+   "t": "Challenges in Achieving Compatibility While Integrating Agriculture 4.0 Technologies",
+   "v": "Smart Farm Management Systems (Apple Academic Press / CRC Press), chapter",
+   "y": 2026,
+   "url": "https://doi.org/10.1201/9781779647283-1"
+  },
+  {
+   "t": "IoT-Powered Cotton Disease Diagnosis: Enhancing Sustainability Through Smart Sensing",
+   "v": "Smart Farm Management Systems (Apple Academic Press / CRC Press), chapter",
+   "y": 2026,
+   "url": "https://doi.org/10.1201/9781779647283-5"
+  },
+  {
+   "t": "Key Privacy Challenges and Security Imperatives for Next-Generation IoT Systems",
+   "v": "Smart Farm Management Systems (Apple Academic Press / CRC Press), chapter",
+   "y": 2026,
+   "url": "https://doi.org/10.1201/9781779647283-8"
+  },
+  {
+   "t": "Smart Agriculture Plant Health Monitoring Using IoT",
+   "v": "Smart Farm Management Systems (Apple Academic Press / CRC Press), chapter",
+   "y": 2026,
+   "url": "https://doi.org/10.1201/9781779647283-15"
+  },
+  {
+   "t": "Sustainable Farming in the Digital Era: AI and IoT Technologies Transforming Agriculture",
+   "v": "Smart Farm Management Systems (Apple Academic Press / CRC Press), chapter",
+   "y": 2026,
+   "url": "https://doi.org/10.1201/9781779647283-2"
+  },
+  {
+   "t": "Automated Waste Management System: A Deep Learning Approach",
+   "v": "Bioengineering and IoT (CRC Press), chapter",
+   "y": 2026,
+   "url": "https://doi.org/10.1201/9781003547020-1"
+  },
+  {
+   "t": "Deep Learning Approach to Detecting Diabetes Mellitus: Addressing the Problem of Data Accessibility and Quality",
+   "v": "Bioengineering and IoT (CRC Press), chapter",
+   "y": 2026,
+   "url": "https://doi.org/10.1201/9781003547020-13"
+  },
+  {
+   "t": "Enhancing Patient Care through the Use of Machine Learning-Powered Internet of Things (IoT) Solutions in the Healthcare Industry",
+   "v": "Bioengineering and IoT (CRC Press), chapter",
+   "y": 2026,
+   "url": "https://doi.org/10.1201/9781003547020-10"
+  },
+  {
+   "t": "Wearables, Internet of Things on Evaluation of Movement in Neck Pain Patients",
+   "v": "Bioengineering and IoT (CRC Press), chapter",
+   "y": 2026,
+   "url": "https://doi.org/10.1201/9781003547020-14"
+  },
+  {
+   "t": "Reinforcement Learning-based Cybersecurity Model for Adaptive Intrusion Detection and Automated Responses",
+   "v": "EPJ Web of Conferences",
+   "y": 2026,
+   "type": "journal-article",
+   "url": "https://doi.org/10.1051/epjconf/202639101013"
+  },
+  {
+   "t": "Enhancing Diabetes Prediction With Deep Learning Under Data Limitations and Irregularities",
+   "v": "Integrating IoT into Smart Healthcare Systems",
+   "y": 2026,
+   "type": "book-chapter",
+   "url": "https://doi.org/10.1201/9781003587828-2"
+  },
+  {
+   "t": "Integrating IoT into Smart Healthcare Systems",
+   "v": "Auerbach Publications",
+   "y": 2026,
+   "type": "book",
+   "url": "https://doi.org/10.1201/9781003587828"
+  },
+  {
+   "t": "Real-Time Patient Health Tracking Using AI-Driven IoT Infrastructure",
+   "v": "Integrating IoT into Smart Healthcare Systems",
+   "y": 2026,
+   "type": "book-chapter",
+   "url": "https://doi.org/10.1201/9781003587828-4"
+  },
+  {
+   "t": "Enhancing Medical Data Privacy and Integrity Using Blockchain Technology",
+   "v": "Integrating IoT into Smart Healthcare Systems",
+   "y": 2026,
+   "type": "book-chapter",
+   "url": "https://doi.org/10.1201/9781003587828-16"
+  },
+  {
+   "t": "Smart Farm Management Systems",
+   "v": "Apple Academic Press",
+   "y": 2026,
+   "type": "book",
+   "url": "https://doi.org/10.1201/9781779647283"
+  },
+  {
+   "t": "Securing IoT: Overcoming Privacy and Data Integrity Challenges",
+   "v": "IoT in Healthcare",
+   "y": 2026,
+   "type": "book-chapter",
+   "url": "https://doi.org/10.1201/9781779641038-10"
+  },
+  {
+   "t": "Identifying and Classifying Pests in the Agricultural Sector Using a Metaheuristic Deep Learning Approach",
+   "v": "Smart Farm Management Systems",
+   "y": 2026,
+   "type": "book-chapter",
+   "url": "https://doi.org/10.1201/9781779647283-10"
+  },
+  {
+   "t": "Maximizing Intrusion Detection in IoT Sector using Ensemble Network with Enhanced Heuristic-Assisted Weighted Feature Fusion Process",
+   "v": "Operations Research Forum",
+   "y": 2026,
+   "type": "journal-article",
+   "url": "https://doi.org/10.1007/s43069-026-00703-5"
+  },
+  {
+   "t": "An intelligent model of tomato leaf disease detection using adaptive hybrid segmentation and Residual ShuffleNet with attention mechanism",
+   "v": "Spectroscopy Letters",
+   "y": 2026,
+   "type": "journal-article",
+   "url": "https://doi.org/10.1080/00387010.2026.2717123"
+  },
+  {
+   "t": "Volatility-adaptive temporal learning framework using hybrid ARIMA-QuadGRU attention for multi-regime financial forecasting",
+   "v": "Scientific Reports",
+   "y": 2026,
+   "type": "journal-article",
+   "url": "https://doi.org/10.1038/s41598-026-68122-4"
+  },
+  {
+   "t": "Smart Agriculture: Early Tomato Leaf Disease Detection Using CNN-Based Deep Learning",
+   "v": "Smart Farm Management Systems",
+   "y": 2026,
+   "type": "book-chapter",
+   "url": "https://doi.org/10.1201/9781779647283-6"
+  },
+  {
+   "t": "Advancing electronic medical data protection through blockchain innovation",
+   "v": "Blockchain and Digital Twin for Smart Hospitals (Elsevier), chapter",
+   "y": 2025,
+   "url": "https://doi.org/10.1016/B978-0-443-34226-4.00010-1"
+  },
+  {
+   "t": "Sustainable Farming in the Digital Era",
+   "v": "Optimizing AI Applications for Sustainable Agriculture",
+   "y": 2025,
+   "type": "other",
+   "url": "https://doi.org/10.1002/9781394287260.ch19"
+  },
+  {
+   "t": "Extended Reality and Security",
+   "v": "Advances in Computational Intelligence and Robotics",
+   "y": 2025,
+   "type": "book-chapter",
+   "url": "https://doi.org/10.4018/979-8-3693-7478-8.ch012"
+  },
+  {
+   "t": "Bioengineering and IoT",
+   "v": "CRC Press",
+   "y": 2025,
+   "type": "book",
+   "url": "https://doi.org/10.1201/9781003547020"
+  },
+  {
+   "t": "Deep Learning Approach to Detecting Diabetes Mellitus",
+   "v": "Bioengineering and IoT",
+   "y": 2025,
+   "type": "book-chapter",
+   "url": "https://doi.org/10.1201/9781003547020-13"
+  },
+  {
+   "t": "Challenges and Key Issues in IoT Privacy and Security",
+   "v": "Bioengineering and IoT",
+   "y": 2025,
+   "type": "book-chapter",
+   "url": "https://doi.org/10.1201/9781003547020-2"
+  },
+  {
+   "t": "Automated Waste Management System",
+   "v": "Bioengineering and IoT",
+   "y": 2025,
+   "type": "book-chapter",
+   "url": "https://doi.org/10.1201/9781003547020-1"
+  },
+  {
+   "t": "An Innovative Onion Disease Classification Framework Using Smart IoT Assisted Multi-Scale Attention-Based ResNeXt with SPP via Modified Cat–Mouse Optimizer",
+   "v": "International Journal of Image and Graphics",
+   "y": 2025,
+   "type": "journal-article",
+   "url": "https://doi.org/10.1142/s0219467827500288"
+  },
+  {
+   "t": "Classification of Dna-Protein Interactions Based on Protein Structure and Sequence Using Convolution Neural Networks and Encoding Techniques",
+   "v": "2025 IEEE International Students' Conference on Electrical, Electronics and Computer Science (SCEECS)",
+   "y": 2025,
+   "type": "proceedings-article",
+   "url": "https://doi.org/10.1109/sceecs64059.2025.10940450"
+  },
+  {
+   "t": "Ripening Stage Detection of Mangoes by Size and Maturity Using Hybrid (1D–2D) Convolution–Based Adaptive Densenet with Attention Mechanism",
+   "v": "International Journal of Image and Graphics",
+   "y": 2025,
+   "type": "journal-article",
+   "url": "https://doi.org/10.1142/s0219467827500197"
+  },
+  {
+   "t": "Optimization-based resource scheduling techniques in cloud computing environment: A review of scientific workflows and future directions",
+   "v": "Computers and Electrical Engineering",
+   "y": 2025,
+   "type": "journal-article",
+   "url": "https://doi.org/10.1016/j.compeleceng.2025.110080"
+  },
+  {
+   "t": "An Intelligent Model of Heuristic Improvement and Transformer-based Adaptive Deep Ensemble Networks with ASPP for Detecting Tuberculosis Disorder using Chest X-Ray Images",
+   "v": "Journal of Information & Knowledge Management",
+   "y": 2025,
+   "type": "journal-article",
+   "url": "https://doi.org/10.1142/s0219649225500273"
+  },
+  {
+   "t": "Automatic Facial Makeup Detection for Device Security Using Machine Learning",
+   "v": "Lecture Notes in Networks and Systems",
+   "y": 2025,
+   "type": "book-chapter",
+   "url": "https://doi.org/10.1007/978-981-97-8329-8_32"
+  },
+  {
+   "t": "Development of student intent-based educational chatbot system with adaptive and attentive DTCN on symmetric convolution approach",
+   "v": "MethodsX",
+   "y": 2025,
+   "type": "journal-article",
+   "url": "https://doi.org/10.1016/j.mex.2025.103542"
+  },
+  {
+   "t": "Improving Electronic Health Record Security with Blockchain",
+   "v": "Decentralized Healing",
+   "y": 2025,
+   "type": "book-chapter",
+   "url": "https://doi.org/10.1201/9781003546559-7"
+  },
+  {
+   "t": "Smart contract vulnerability detection: utilizing finite element interpolated neural networks for enhanced security in blockchain applications",
+   "v": "Progress in Artificial Intelligence",
+   "y": 2025,
+   "type": "journal-article",
+   "url": "https://doi.org/10.1007/s13748-025-00405-9"
+  },
+  {
+   "t": "Species identification for Indian seafood markets: A machine learning approach with a fish dataset",
+   "v": "Data in Brief",
+   "y": 2025,
+   "type": "journal-article",
+   "url": "https://doi.org/10.1016/j.dib.2024.111209"
+  },
+  {
+   "t": "Multi-order hypergraph convolutional network framework for intracranial brain hemorrhage detection in wearable healthcare systems",
+   "v": "Knowledge-Based Systems",
+   "y": 2025,
+   "type": "journal-article",
+   "url": "https://doi.org/10.1016/j.knosys.2025.114234"
+  },
+  {
+   "t": "Smart Bus Location Tracker",
+   "v": "International Journal of Innovative Science and Research Technology",
+   "y": 2025,
+   "type": "journal-article",
+   "url": "https://doi.org/10.38124/ijisrt/25may1370"
+  },
+  {
+   "t": "An intelligent framework of groundnut plant disease classification using heuristic approach-aided multilevel K-means clustering and attention-based hybrid dilated residual network",
+   "v": "Australian Journal of Electrical and Electronics Engineering",
+   "y": 2025,
+   "type": "journal-article",
+   "url": "https://doi.org/10.1080/1448837x.2025.2529098"
+  },
+  {
+   "t": "A Novel Chatbot Driven by Sentiment Analysis Using a Capsule Network and BiLSTM for Online User Feedback on Consumer Electronics",
+   "v": "IEEE Transactions on Consumer Electronics",
+   "y": 2025,
+   "type": "journal-article",
+   "url": "https://doi.org/10.1109/tce.2025.3593110"
+  },
+  {
+   "t": "Novel load balancing mechanism for cloud networks using dilated and attention-based federated learning with Coati Optimization",
+   "v": "Scientific Reports",
+   "y": 2025,
+   "type": "journal-article",
+   "url": "https://doi.org/10.1038/s41598-025-99559-8"
+  },
+  {
+   "t": "Erratum to “Identify and classify pests in the agricultural sector using metaheuristics deep learning approach” [Franklin Open Volume 3, June 2023, 100024]",
+   "v": "Franklin Open",
+   "y": 2024,
+   "type": "journal-article",
+   "url": "https://doi.org/10.1016/j.fraope.2024.100122"
+  },
+  {
+   "t": "Improved optimization algorithm for resource management in cloud applications with performance monitor of VM provisioning, placement and recycling",
+   "v": "Journal of High Speed Networks",
+   "y": 2024,
+   "type": "journal-article",
+   "url": "https://doi.org/10.3233/jhs-230212"
+  },
+  {
+   "t": "Energy Aware Optimal Virtual Machine Scheduling in Cloud Environment Using Hybridized Egret Swarm with Sea Lion Optimization Algorithm",
+   "v": "Neural Processing Letters",
+   "y": 2024,
+   "type": "journal-article",
+   "url": "https://doi.org/10.1007/s11063-024-11706-w"
+  },
+  {
+   "t": "Designing an optimal task scheduling and VM placement in the cloud environment with multi-objective constraints using Hybrid Lemurs and Gannet Optimization Algorithm",
+   "v": "Network: Computation in Neural Systems",
+   "y": 2024,
+   "type": "journal-article",
+   "url": "https://doi.org/10.1080/0954898x.2024.2412678"
+  },
+  {
+   "t": "Solar energy prediction in IoT system based optimized complex-valued spatio-temporal graph convolutional neural network",
+   "v": "Knowledge-Based Systems",
+   "y": 2024,
+   "type": "journal-article",
+   "url": "https://doi.org/10.1016/j.knosys.2024.112400"
+  },
+  {
+   "t": "Sentiment Analysis-Based Automatic Stress and Emotion Recognition using Weighted Fused Fusion-Based Cascaded DTCN with Attention Mechanism from EEG Signal",
+   "v": "Journal of Information & Knowledge Management",
+   "y": 2024,
+   "type": "journal-article",
+   "url": "https://doi.org/10.1142/s0219649224500618"
+  },
+  {
+   "t": "Enhanced security mechanism in vehicular networks using ensemble machine learning to detect malicious activity in VANETs",
+   "v": "Journal of Discrete Mathematical Sciences and Cryptography",
+   "y": 2024,
+   "type": "journal-article",
+   "url": "https://doi.org/10.47974/jdmsc-2075"
+  },
+  {
+   "t": "A novel approach to IoT security for intrusion detection system using ensemble network and heuristic-assisted feature fusion",
+   "v": "Journal of Discrete Mathematical Sciences and Cryptography",
+   "y": 2024,
+   "type": "journal-article",
+   "url": "https://doi.org/10.47974/jdmsc-2092"
+  },
+  {
+   "t": "Electronic health records protection strategy by using blockchain approach",
+   "v": "Multimedia Tools and Applications",
+   "y": 2024,
+   "type": "journal-article",
+   "url": "https://doi.org/10.1007/s11042-024-19772-x"
+  },
+  {
+   "t": "Secure Federated Cloud Storage Protection Strategy Using Hybrid Heuristic Attribute-Based Encryption With Permissioned Blockchain",
+   "v": "IEEE Access",
+   "y": 2024,
+   "type": "journal-article",
+   "url": "https://doi.org/10.1109/access.2024.3447829"
+  }
+ ],
+ "news": [],
+ "books": [],
+ "sources": {
+  "ORCID": "2026-12-28",
+  "Crossref": "2026-12-28"
+ },
+ "issn": {}
+}

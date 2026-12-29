@@ -471,6 +471,67 @@ dialog#lightbox button{position:absolute;top:10px;right:10px;background:var(--in
 .toast.show{opacity:1;transform:translateX(-50%)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+/* ===== text layout: justified prose, balanced headings, tidy phone view ===== */
+h1,h2,h3,h4,.pubs .t,.pat h3,.bk h3,.news-list a,.bk-cover b,.cover b,.g-card figcaption b,.g-tile b{text-wrap:balance}
+.lede,.hero p.intro,.about-grid p,.galaxy-head p,.panel .sub,.g-card figcaption>span,.g-tile>span,.timeline p,.ideas li p,.grant p,.roles li,.share p,.sync-note,.also,footer p,footer small,.bot-msg p{
+  text-align:justify;text-justify:inter-word;text-wrap:wrap;-webkit-hyphens:manual;hyphens:manual;-webkit-hyphenate-limit-before:4;-webkit-hyphenate-limit-after:3;hyphenate-limit-chars:8 4 3;overflow-wrap:break-word}
+.g-card figcaption>span,.g-tile>span{display:block;line-height:1.55}
+.lede{line-height:1.65}
+.about-grid p{line-height:1.7}
+.path span.nb,.nb{display:inline;white-space:nowrap;font-size:inherit}
+header.nav{background:color-mix(in srgb,var(--bg) 97%,transparent)}
+.metric-table td,.metric-table th+th{padding-left:14px;white-space:nowrap}
+.metric-table th+th{text-align:right}
+.goal p{align-items:baseline}.goal p span{white-space:nowrap}
+.topcited b,.grant-top span{white-space:nowrap}
+.edu li{align-items:baseline}
+.cover{width:250px;gap:12px;overflow:hidden}.cover b{font-size:1.18rem;line-height:1.2;position:relative}.cover small{line-height:1.4;position:relative}
+.impact-grid>.panel{display:flex;flex-direction:column}#citeChart{margin:auto 0}
+.bot-fab{transition:transform .25s,opacity .25s}
+@media (max-width:640px){
+  body{font-size:16px}
+  .wrap{padding:0 20px}
+  section{padding:56px 0}
+  .hero{padding:32px 0 24px}
+  #pulse,#intro-video,#journey,#contact{padding-top:24px!important}
+  h2{font-size:1.95rem}
+  .lede{font-size:1rem;margin-top:.6rem}
+  .hero p.intro{font-size:1.06rem;line-height:1.65;margin:1rem 0 1.4rem}
+  .who small{font-size:.86rem}
+  .rank-badge{font-size:.86rem;width:100%}
+  .hero .ctas{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .hero .ctas .btn{justify-content:center;text-align:center;padding:.8rem .5rem;font-size:.92rem;white-space:nowrap}
+  .ids{display:grid;grid-template-columns:1fr;gap:8px}
+  .telemetry{margin-top:28px}.telemetry div{padding:14px 16px}.telemetry span{line-height:1.4;display:inline-block}.telemetry span span{display:inline}
+  .pulse-grid{grid-template-columns:1fr 1fr;gap:10px;margin-top:22px}
+  .pulse-card{padding:16px 14px}.pulse-card h3{font-size:.92rem;line-height:1.2;min-height:28px}.pulse-card>b{font-size:2rem;margin-top:.8rem}.pulse-card>span{font-size:.84rem;line-height:1.35}
+  .pulse-card dl{gap:1rem}.pulse-card dt{font-size:.76rem}.pulse-card em{font-size:.78rem;line-height:1.35}
+  .goals{gap:10px;margin-top:10px}.goal{padding:16px}.goal p{font-size:.92rem}
+  .galaxy-head{padding:22px 18px 0}.galaxy-read{padding:0 18px}.galaxy details{padding:12px 18px 20px}
+  .panel,.g-card{padding:18px}
+  .bento,.impact-grid,.two,.about-grid{margin-top:24px}
+  .about-grid{gap:28px}.about-grid p{max-width:none}
+  .timeline li{padding-bottom:20px}.timeline p{margin-bottom:0}
+  .g-feature figcaption b,.g-cert figcaption b{font-size:1.4rem}
+  .g-tile{min-height:0}.g-tile>b{margin-top:4px}
+  #citeChart text{font-size:15px}
+  .lede,.hero p.intro,.about-grid p,.galaxy-head p,.g-card figcaption>span,.g-tile>span,.ideas li p,#journey li>span{-webkit-hyphens:auto;hyphens:auto}
+  #journey li>span{text-align:justify}
+  .pub-tools{margin:22px 0 14px}.pub-tools select{width:100%}
+  .pubs .side{margin-top:.4rem}
+  .pat-stats{width:100%;justify-content:space-between}
+  .dl-row{display:grid;grid-template-columns:1fr;gap:10px}.dl-row .btn,.more{justify-content:center;width:100%}
+  .shelf{grid-template-columns:1fr 1fr;gap:24px 14px;margin:24px 0 40px}
+  .bk-cover{padding:14px 12px}.bk-cover b{font-size:.9rem}.bk h3{font-size:.92rem}.bk p{font-size:.8rem}
+  .cover{width:220px;margin:0 auto}.cover b{font-size:1.05rem}
+  .match{padding:26px 18px;border-radius:22px}.ideas li{padding:16px}
+  .tip{padding:20px 18px}.tip p{min-height:0;font-size:1.08rem}
+  .contact-grid{gap:28px;margin-top:20px}.profiles a{align-items:baseline;gap:12px}.profiles a span{text-align:right}
+  footer{padding:28px 0 90px}.vcount{width:100%;justify-content:space-between;gap:10px}.vcount span{line-height:1.3}
+  .bot-fab.away{transform:translateY(90px);opacity:0;pointer-events:none}
+  .bot-nudge{display:none}
+}
+@media (max-width:350px){.pulse-grid,.shelf{grid-template-columns:1fr}.hero .ctas .btn{white-space:normal}}
 </style>
 </head>
 <body>
@@ -518,7 +579,7 @@ dialog#lightbox button{position:absolute;top:10px;right:10px;background:var(--in
         <div class="ctas">
           <a class="btn" href="#publications">Explore my research</a>
           <a class="btn ghost" href="#collaborate">Find a project with me</a>
-          <a class="btn ghost" href="#intro-video" id="watchBtn">▶ Watch 1-min intro</a>
+          <a class="btn ghost" href="#intro-video" id="watchBtn">▶ 1-min intro</a>
           <button class="btn ghost cvBtn" type="button">Request my CV</button>
         </div>
         <div class="ids" aria-label="Research profiles">
@@ -594,7 +655,7 @@ dialog#lightbox button{position:absolute;top:10px;right:10px;background:var(--in
       <figure class="g-card g-feature g-cert" data-full="gallery/top2-percent-scholar-2026.jpg" tabindex="0">
         <span class="zoom-hint">View certificate</span>
         <img src="gallery/top2-percent-scholar-2026.jpg" alt="ScholarlyIndex 2026 verified ranking certificate for Atul B. Kathole: World Top 2% Scholar, Computer Science and Information Technology" loading="lazy">
-        <figcaption><b>World Top 2% Scholar</b><span>Computer Science and Information Technology, ScholarlyIndex 2026 Official Edition (data through 31 December 2025). Scan the QR code on the certificate to verify it.</span></figcaption>
+        <figcaption><b>World Top 2% Scholar</b><span>Computer Science and Information Tech&shy;nology, Scholarly&shy;Index 2026 Official Edition (data through 31 December 2025). Scan the QR code on the certificate to verify it.</span></figcaption>
       </figure>
       <figure class="g-card g-feature" data-full="gallery/top1000-world-rank-33.jpg" tabindex="0">
         <span class="zoom-hint">View certificate</span>
@@ -624,7 +685,7 @@ dialog#lightbox button{position:absolute;top:10px;right:10px;background:var(--in
       <div>
         <p>I'm a Professor in the Department of Computer Engineering and Associate Dean – Academics at Ajeenkya D. Y. Patil University, Pune, with more than 17 years of teaching and one year of industry experience.</p>
         <p>My research covers the Internet of Things, machine learning, network and cyber security, cloud computing and blockchain. Most of it is applied: detecting crop disease in the field, protecting health records, securing vehicular networks, and making cloud and sensor systems use less energy.</p>
-        <p>I serve as a reviewer and editor for <b><span data-live="journals">50</span> Scopus and SCI journals</b> — including IEEE Access, Applied Soft Computing, Biomedical Signal Processing and Control and Taylor &amp; Francis Applied AI — with <a href="https://orcid.org/0000-0002-6162-8200" target="_blank" rel="noopener"><span data-live="reviews">337</span> peer reviews verified on ORCID</a>. That reviewing has earned me more than <span data-live="years">21</span> years of open access to Scopus, ScienceDirect and Reaxys. I also chair conference sessions and coordinate accreditation work for NBA, NAAC and NIRF.</p>
+        <p>I serve as a reviewer and editor for <b><span data-live="journals">50</span> Scopus and SCI journals</b> — including IEEE Access, Applied Soft Computing, Biomedical Signal Processing and Control and Taylor &amp; Francis Applied AI — with <a href="https://orcid.org/0000-0002-6162-8200" target="_blank" rel="noopener"><span data-live="reviews">337</span> peer reviews verified on ORCID</a>. That reviewing has earned me more than <span data-live="years">21</span> years of open access to Scopus, Science&shy;Direct and Reaxys. I also chair conference sessions and coordinate accreditation work for NBA, NAAC and NIRF.</p>
         <h3 style="margin:2rem 0 .6rem">Education</h3>
         <ul class="edu">
           <li>Ph.D., Computer Science &amp; Engineering <span>SGBAU</span></li>
@@ -790,7 +851,7 @@ dialog#lightbox button{position:absolute;top:10px;right:10px;background:var(--in
       <li><time>2017</time><b>Pune, and going global</b><span>International PCT patent published; first hands-on workshops</span></li>
       <li><time>2021</time><b>Patents granted</b><span>Smart device for online classes, portable cold storage, child safety device</span></li>
       <li><time>2023</time><b>A paper the world used</b><span>Federated-learning breast cancer detection, now cited <span data-live="topCites" style="all:unset">126</span> times</span></li>
-      <li><time>2026</time><b>World Rank #33</b><span>World Top 2% Scholar, <span data-live="cites" style="all:unset">1,446</span> citations, h-index <span data-live="h" style="all:unset">22</span>, Associate Dean at ADYPU</span></li>
+      <li><time>2026</time><b>World Rank #33</b><span>World Top 2% Scholar, <span data-live="cites" style="all:unset">1,446</span> citations, <span class="nb">h-index</span> <span data-live="h" style="all:unset">22</span>, Associate Dean at ADYPU</span></li>
     </ol>
     <div class="tip">
       <span>Research tip for today</span>
@@ -1261,7 +1322,7 @@ function renderPubs(){
   $('#pubList').innerHTML = list.length ? list.slice(0,shown).map((p,i)=>`<li>
       <div class="yr">${p[2]}</div>
       <div><div class="t">${esc(p[0])}</div><div class="v">${esc(p[1])}</div><div class="tg">${p.tags.map(t=>`<span>${AREAS.find(a=>a.k===t).label}</span>`).join('')}</div></div>
-      <div class="side">${p[3]?`<span class="cites">${p[3]} cites</span>`:''}<button data-i="${PUBS.indexOf(p)}">Copy citation</button><a href="${p.url||'https://scholar.google.com/scholar?q='+encodeURIComponent(p[0])}" target="_blank" rel="noopener">Find paper</a></div>
+      <div class="side">${p[3]?`<span class="cites">${p[3]} ${p[3]===1?'cite':'cites'}</span>`:''}<button data-i="${PUBS.indexOf(p)}">Copy citation</button><a href="${p.url||'https://scholar.google.com/scholar?q='+encodeURIComponent(p[0])}" target="_blank" rel="noopener">Find paper</a></div>
     </li>`).join('') : `<li style="display:block;color:var(--muted)">No papers match “${esc($('#q').value)}”. Try a broader word like “IoT” or clear the area filter.</li>`;
   $('#moreBtn').style.display = list.length>shown ? '' : 'none';
   $('#pubList').querySelectorAll('button[data-i]').forEach(b=>b.onclick=()=>{ navigator.clipboard?.writeText(cite(PUBS[b.dataset.i])).then(()=>toast('Citation copied'),()=>toast(cite(PUBS[b.dataset.i]))); });
@@ -1880,6 +1941,9 @@ $('#bibBtn').onclick=()=>{
 };
 document.querySelectorAll('.cvBtn').forEach(b=>b.onclick=()=>{ $('#cs').value='CV request'; $('#cm').value='Hello Dr. Kathole, I would like to request your CV.\n\nPurpose: \nOrganisation: ';
   $('#contact').scrollIntoView({behavior:reduced?'auto':'smooth'}); toast('Add your name, email and purpose, then send. The CV is shared on request.'); });
+
+/* phone: tuck the chat button away while reading down, bring it back on scroll up */
+(function(){ const f=$('#botFab'); if(!f) return; let y=scrollY; addEventListener('scroll',()=>{ const n=scrollY; if(Math.abs(n-y)<8) return; f.classList.toggle('away',n>y&&n>300); y=n; },{passive:true}); })();
 </script>
 </body>
 </html>

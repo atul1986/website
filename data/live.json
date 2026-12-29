@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-28T12:58:40.497Z",
+ "updated": "2026-12-29T08:19:02.229Z",
  "orcid": {
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "works": 81,
   "reviews": 337,
   "journalCount": 50,
@@ -689,12 +689,6 @@
    "source": "Nature"
   },
   {
-   "title": "SENTINEL-Chain: a blockchain-integrated privacy-preserving framework for secure healthcare data publishing - Frontiers",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRWRrZjhQZnJaa2pkUW0xVHZxNGwwSl93WHZhSVkxbGdhNjdwVGtvLUo0a1YtaHBwY25TVExweVlXR0lzNmdRX29ody1Vb1RxSlNQYlJJMnBwM0lSR0llMjJpemI2bDZFZk01Yk9UYWRMaW11X3Exd3VveDhDTENJZjFBLWZiUXVsbHZYcnpNaDRySEpiSkpV?oc=5",
-   "date": "Tue, 28 Apr 2026 01:00:38 GMT",
-   "source": "Frontiers"
-  },
-  {
    "title": "Novel load balancing mechanism for cloud networks using dilated and attention-based federated learning with Coati Optimization - Nature",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2bDVYZm9oakdBYU55LVNPVkxrX05oTUE2TDVuR3NDbUVieEY4dGtONGg4bjc4MUZfdm9iTjBUYm5vaGNRcnBMRml5bnRLcWlUQTlCdFpwZ2NrZEwzOEtv?oc=5",
    "date": "Thu, 01 May 2025 07:00:00 GMT",
@@ -703,10 +697,10 @@
  ],
  "books": [],
  "sources": {
-  "ORCID": "2026-12-28",
-  "Crossref": "2026-12-28",
-  "ORCID reviews": "2026-12-28",
-  "Google News": "2026-12-28"
+  "ORCID": "2026-12-29",
+  "Crossref": "2026-12-29",
+  "ORCID reviews": "2026-12-29",
+  "Google News": "2026-12-29"
  },
  "issn": {
   "issn:1110-8665": "Egyptian Informatics Journal",
@@ -756,6 +750,7 @@
   "issn:2161-3915": "Transactions on Emerging Telecommunications Technologies",
   "issn:1751-8636": "IET Communications",
   "issn:0022-474X": "Journal of Stored Products Research",
-  "issn:1087-6545": "Applied Artificial Intelligence"
+  "issn:1087-6545": "Applied Artificial Intelligence",
+  "issn:2405-9595": "ICT Express"
  }
 }

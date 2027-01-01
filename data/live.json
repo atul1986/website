@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-31T07:56:15.818Z",
+ "updated": "2027-01-01T08:11:28.938Z",
  "orcid": {
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "works": 81,
-  "reviews": 344,
+  "reviews": 345,
   "journalCount": 50,
   "journals": [
    [
@@ -68,7 +68,7 @@
    ],
    [
     "Computers and Electronics in Agriculture",
-    21
+    22
    ],
    [
     "Cybernetics and Systems",
@@ -697,10 +697,10 @@
  ],
  "books": [],
  "sources": {
-  "ORCID": "2026-12-31",
-  "Crossref": "2026-12-31",
-  "ORCID reviews": "2026-12-31",
-  "Google News": "2026-12-31"
+  "ORCID": "2027-01-01",
+  "Crossref": "2027-01-01",
+  "ORCID reviews": "2027-01-01",
+  "Google News": "2027-01-01"
  },
  "issn": {
   "issn:1110-8665": "Egyptian Informatics Journal",

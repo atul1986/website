@@ -39,5 +39,16 @@
   "works": 81,
   "reviews": 344,
   "days": 7748
+ },
+ {
+  "d": "2027-01-01",
+  "citations": 1446,
+  "hIndex": 22,
+  "i10": 44,
+  "scopusCitations": 730,
+  "scopusDocs": 84,
+  "works": 81,
+  "reviews": 345,
+  "days": 7747
  }
 ]
